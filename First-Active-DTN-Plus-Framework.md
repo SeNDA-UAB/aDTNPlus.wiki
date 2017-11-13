@@ -1,4 +1,4 @@
-This page defines the different extensions that the framework allows to modify, it also show's the defined variables that every function have access and the header's that can be used in the codes.
+This page defines the different extensions that the framework allows to modify, it also shows the defined variables that every function have access and the header's that can be used in the codes.
 
 * [Extensions](#extensions)
 * [Function Parameters](#function-parameters)
