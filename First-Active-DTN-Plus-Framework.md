@@ -26,7 +26,9 @@ By default the bundle container creation sets the variables **delivered** and **
 
 The bundle container creation function has the following signature:
 
-`void bundleContainerCreation()`
+```c++
+void bundleContainerCreation()
+```
 
 ## Bundle Container Deletion
 
@@ -40,7 +42,9 @@ By default the bundle container deletion does nothing.
 
 The bundle container deletion function has the following signature:
 
-`void bundleContainerDeletion()`
+```c++
+void bundleContainerDeletion()
+```
 
 ## Check Destination
 
@@ -54,7 +58,9 @@ By default the check destination returns an empty array.
 
 The Check destination function has the following signature:
 
-`std::vector<std::string> checkDestination()`
+```c++
+std::vector<std::string> checkDestination()
+```
 
 ## Check Lifetime
 
@@ -68,7 +74,9 @@ By default the check lifetime function returns **false**.
 
 The check lifetime function has the following signature:
 
-`bool checkLifetime()`
+```c++
+bool checkLifetime()
+```
 
 ## Check Forward
 
@@ -82,7 +90,9 @@ By default the check forward function returns an empty array.
 
 The check forward function has the following signature:
 
-`std::vector<std::string> checkForward()`
+```c++
+std::vector<std::string> checkForward()
+```
 
 # Function Parameters
 
