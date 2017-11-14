@@ -97,12 +97,13 @@ std::vector<std::string> checkForward()
 # Function Parameters
 
 All the extensions have access to the following variables:
-
- * ns
- * bs
- * bps
- * super
- * g_timeFrom2000
+```c++
+   Json ns;
+   Json bs;
+   json bps;
+   super();
+   uint64_t g_timeFrom2000
+```
 
 ## ns (Node State)
 
@@ -114,8 +115,8 @@ The node state has the following paths to access some variables:
 
  * id : it contains the identification name of the current node. (std::string)
  * eid.connected.all : it contains the current connected endpoints. (std::vector<std::string>)
- * eid.connected.single : it contains the current singleton connected endpoints. (std::vector<std::string)
- * eid.registered : it contains a list of the registered endpoints in the node. (std::vector<std::string)
+ * eid.connected.single : it contains the current singleton connected endpoints. (std::vector<std::string>)
+ * eid.registered : it contains a list of the registered endpoints in the node. (std::vector<std::string>)
 
 To access to this information it must be used the **()** call. e.g.: ns("id"), ns("eid.registered")
 
