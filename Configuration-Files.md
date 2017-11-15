@@ -51,6 +51,7 @@ This section contains the information of the logger.
 This section contains the constants used in the platform.
 
 * **timeout** : time in seconds for each socket used in the platform to perform a timeout (With bigger timeouts the platform takes longer to close, but if this is not a problem it makes fewer calls)
+* **queueByteSize** : size in bytes that can hold the queue, if full drops the new bundles, it can contain the factor (B, K, M or G) if not specified it is taken as bytes by default.
 
 ### BundleProcess
 This section contains the paths to the folders used by the processor. (All paths must have rw permissions)
@@ -61,6 +62,7 @@ This section contains the paths to the folders used by the processor. (All paths
 * **deliveryPath** : path to save the not correctly delivered bundles.
 * **trashAggregationReception** : path to save the trashed bundles when aggregating in the node.
 * **trashAggregationDelivery** : path to save the trashed bundles when aggregating at delivery.
+* **trashDropp** : path to save the trashed bundles when full queue.
 
 ### AppListener
 This section contains the values used by the listener.
